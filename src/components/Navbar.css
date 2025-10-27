@@ -1,0 +1,17 @@
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed; /* fixa o navbar na tela */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--navbar-height); /* altura usada para compensar o conteúdo */
+    padding: 0 1rem;
+}
+
+/* Alinha os botões dentro do nav e garante espaçamento */
+nav a,
+nav button {
+    margin: 0 0.5rem;
+}
